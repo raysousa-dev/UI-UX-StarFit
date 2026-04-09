@@ -40,5 +40,5 @@ Este projeto foi idealizado e construído em equipe. Meu papel principal foi a i
 | :--- | :--- | :--- |
 | Ana Luiza | Front-end | [@analuizanovaes](https://github.com/analuizanovaes) |
 | Vitor Sousa | Banco de Dados | [@vitorguinomio](https://github.com/vitorguinomio) |
-| Rayane Sousa | UI/UX Design | [@raysousa-prog](https://github.com/raysousa-dev) |
+| Rayane Sousa | UI/UX Design | [@raysousa-dev](https://github.com/raysousa-dev) |
 | Calebe Ferreira | Back-end | [@SpellmanKing](https://github.com/SpellmanKing) |
